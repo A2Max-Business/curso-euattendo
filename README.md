@@ -4,7 +4,7 @@ Curso visual da plataforma EuAttendo (crm.euattendo.com.br): cada tela do sistem
 fotos, setas e um simulador. Site estático, sem build.
 
 - `index.html` — a página inteira (textos, lições, simulador e busca embutidos).
-- `curso/capturas/` — 1.564 fotos 1440×900 em WebP.
+- `curso/capturas/` — 1.308 fotos 1440×900 em WebP.
 - `curso/logo-euattendo.png`, `curso/icone-euattendo.png` — marca.
 - `vercel.json` — `/curso` redireciona para `/`; cache longo nas fotos.
 - `ferramentas/` — scripts que geraram esta versão (não vão para o ar, ver `.vercelignore`).
@@ -32,3 +32,9 @@ Abra http://127.0.0.1:4600/
 
 Projeto Vercel apontando para este repositório, sem build (Framework: Other).
 Endereço próprio sugerido: `curso.euattendo.com.br` (CNAME para a Vercel) — pendente de OK.
+
+## Versão para clientes
+
+`ferramentas/rebrand_html.py` tira por padrão o grupo "Admin da plataforma" (telas que só o
+dono do servidor acessa). Para gerar com ele: `--com-admin` (as fotos do Admin precisam voltar
+para `curso/capturas/`, geradas por `trocar_logo.py` a partir de `ferramentas/fonte/`).
